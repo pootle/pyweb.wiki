@@ -1,4 +1,3 @@
-This is a semi organised set of pages describing various aspects of pyweb and how to use it.
 ## Use cases
 I wanted a simple way to use any web browser as the gui into Python apps that control hardware on Raspberry Pi's.
 
