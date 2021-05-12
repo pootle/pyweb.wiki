@@ -7,14 +7,16 @@ When the user goes to the application's website root page (i.e. the url without 
 
 In the application's main module (the one set in the environment variable - `export FLASK_APP=tut1.py`), there will typically be:
 
-    app = web_tut1()                          # this initialises the application and places it in the variable app
+    app = web_tut1()                          # initialises the application and places it in the variable app
 
 and later:
 
-    @app.route('/')                           # 'app' is an instance of the app's class already setup. When the path (the part after the '/')
-                                              # is empty, flask will call the function declared after this 'decorator'
+    @app.route('/')                           # 'app' is an instance of the app's class already setup. When
+                                              # the path (the part after the '/') is empty, flask will call
+                                              # the function declared after this 'decorator'
     def redir():                              # Here is the function Flask calls (there are no parameters)
-        return redirect(url_for('index'))     # and this returns a signpost that tells (Flask to tell) the web browser to go somewhere else -
+        return redirect(url_for('index'))     # and this returns a signpost that tells (Flask to tell)
+                                              # the web browser to go somewhere else -
                                               # in this case to set the 'path' to 'index'
 (decorators are part of the python language - [the gory detail is here](https://en.wikipedia.org/wiki/Python_syntax_and_semantics#Decorators))
 
