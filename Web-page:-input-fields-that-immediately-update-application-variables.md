@@ -1,7 +1,8 @@
 Html input fields can be setup to update application variables. This means that whenever the user changes the value of the field on the web page (and 'leaves' the field) the new value is immediately sent to the Flask, and then a variable (strictly speaking an attribute) is updated.
 
 If the application needs to take action when the value changes, then it can use `@property.setter` to call a function when this happens.
-##simple input fields
+
+## simple input fields
     <input value="{app.number_A:7.3f}" onchange="field_update(this, 'float')" id="number_A" autocomplete="off" style="width: 7em;" />
 
 1. It is an input field with the default type (string). It is easier to use string even for numbers as more meaning error handling can be included - for example if user enters `7.2.3` in a float field.
@@ -13,7 +14,7 @@ If the application needs to take action when the value changes, then it can use 
 5. `autocomplete="off"`. Some web browsers will use the last value they saw on this field of the web page to override the value by default. This setting prevents the value being changed.
 6. `style="width: 7em;"` By default input fields are quite long, this just sets the field size. Change as appropriate
 
-##drop down (select) fields
+## drop down (select) fields
 This approach can also be used with drop down menus, although some extra parts are needed in this case. This example also shows the use of a setter to intercept the update to provide added functionality - in this example, setting the rotation applied to a camera image.
 
 First here are the code snippets used in the application code:
