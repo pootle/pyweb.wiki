@@ -20,10 +20,13 @@ This approach can also be used with drop down menus, although some extra parts a
 
 First here are the code snippets used in the application code:
 
-`self._cam_rotation = tempcam.rotation`  Initialise a variable to the current camera's setting. Because the physical camera may not be 'open' all the time, we hold the value in the application class. Note the `_` prefix
+`self._cam_rotation = tempcam.rotation`
+
+Initialise a variable to the current camera's setting. Because the physical camera may not be 'open' all the time, we hold the value in the application class. Note the `_` prefix
 
 
 `self.cam_rotation_LIST = {'values': (0, 90, 180, 270), 'display': ('0', '90', '180', '270')}`.
+
 For drop down menus (html `select` fields) use the attribute's name _ `_LIST` to hold a small dict the defines the application values (integers) and the values shown to the user (strings) in 2 matching lists.
 
     @property
