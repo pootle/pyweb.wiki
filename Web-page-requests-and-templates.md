@@ -22,10 +22,10 @@ and later:
 
 This is followed by :
 
-    @app.route('/index')                      # This tells Flask to call the following function when the path is `index`
+    @app.route('/index')                      # tells Flask to call the next function when the path is `index`
     def index():                              # And here is the function....
         with open('templates/index.html', 'r') as tfile:
-                                              # use python's context management to open the file `templates/index.html`
+                                              # use context management to open the file `templates/index.html`
             return tfile.read().format(app=app)
                                               # read the file into a string and then format it
                                               # passing the application instance as the only parameter
